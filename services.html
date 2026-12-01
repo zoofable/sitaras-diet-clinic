@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plans &amp; Health Conditions | Sitara's Diet Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky Site Header & Navigation -->
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-name">Sitara's Diet Clinic</span>
+          <span class="brand-motto">Eat well to live well</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          Menu
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li>
+              <a href="services.html" class="nav-link active"
+                >Plans &amp; Conditions</a
+              >
+            </li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Page Banner -->
+      <section class="page-banner">
+        <div class="container">
+          <span class="badge-pink">Eat well to live well</span>
+          <h1>Consultation Fee Structure &amp; Treated Conditions</h1>
+          <p class="banner-subtitle">
+            Clear, structured online consultation sessions and monthly
+            personalized diet plans.
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. One-Time Consultation Options -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>One-Time Online Consultations</h2>
+            <p class="section-subtitle">
+              Every new client begins by submitting the pre-consultation Google
+              Form prior to their session.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card pricing-card">
+              <span class="card-tag">Basic Consultation</span>
+              <h3>Initial Consultation</h3>
+              <p class="price-highlight">₹500</p>
+              <p class="price-note">Duration: 30 – 40 minutes</p>
+              <p>
+                Ideal for general wellness assessment, understanding your
+                current food habits, and identifying actionable dietary
+                improvements.
+              </p>
+            </article>
+
+            <article class="card pricing-card card-accent-pink">
+              <span class="card-tag">Therapeutic / Medical Case</span>
+              <h3>Detailed Consultation</h3>
+              <p class="price-highlight">₹800</p>
+              <p class="price-note">Duration: 45 – 60 minutes</p>
+              <p>
+                In-depth clinical evaluation for complex medical cases, hormonal
+                disorders, lab report reviews, and therapeutic nutrition
+                planning.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Monthly Diet Plan Packages + Semantic Fee Table -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Monthly Diet Plan Packages</h2>
+            <p class="section-subtitle">
+              Ongoing personalized diet charts, follow-up sessions, and direct
+              WhatsApp guidance.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card pricing-card">
+              <h3>Basic Plan</h3>
+              <p class="price-highlight">₹3,000 <span>/ month</span></p>
+              <p class="price-note">
+                Perfect for those starting their wellness journey
+              </p>
+              <ul class="feature-list">
+                <li>Personalized Diet Chart</li>
+                <li>2 Follow-ups / Month</li>
+                <li>WhatsApp Guidance</li>
+                <li>Basic Lifestyle Tips</li>
+              </ul>
+            </article>
+
+            <article class="card pricing-card card-featured">
+              <span class="badge-pink">Most Popular</span>
+              <h3>Standard Plan</h3>
+              <p class="price-highlight">₹5,000 <span>/ month</span></p>
+              <p class="price-note">
+                For consistent results &amp; sustainable lifestyle changes
+              </p>
+              <ul class="feature-list">
+                <li>Weekly Follow-ups</li>
+                <li>Customized Meal Planning</li>
+                <li>Lifestyle Modification Support</li>
+                <li>WhatsApp Guidance</li>
+                <li>Progress Tracking</li>
+              </ul>
+            </article>
+
+            <article class="card pricing-card">
+              <h3>Therapeutic Plan</h3>
+              <p class="price-highlight">₹7,000 <span>/ month</span></p>
+              <p class="price-note">
+                For specific health conditions with expert care
+              </p>
+              <ul class="feature-list">
+                <li>Diabetes / Thyroid / PCOS / Menopause Nutrition</li>
+                <li>Close Monitoring</li>
+                <li>Weekly Review + Support</li>
+                <li>Personalized Therapeutic Plan</li>
+                <li>Priority WhatsApp Support</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Structured Tabular Comparison -->
+          <div class="table-wrapper">
+            <h3 class="table-title">Quick Plan Comparison</h3>
+            <table class="fee-table">
+              <thead>
+                <tr>
+                  <th>Plan / Consultation</th>
+                  <th>Duration / Frequency</th>
+                  <th>Follow-Up Support</th>
+                  <th>Charges</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Initial Consultation</td>
+                  <td>30 – 40 mins (Single Session)</td>
+                  <td>Pre-consultation form review</td>
+                  <td>₹500</td>
+                </tr>
+                <tr>
+                  <td>Detailed Consultation</td>
+                  <td>45 – 60 mins (Therapeutic Case)</td>
+                  <td>Medical &amp; dietary assessment</td>
+                  <td>₹800</td>
+                </tr>
+                <tr>
+                  <td>Basic Plan</td>
+                  <td>1 Month</td>
+                  <td>2 Follow-ups / Month + WhatsApp</td>
+                  <td>₹3,000 / month</td>
+                </tr>
+                <tr>
+                  <td>Standard Plan (Most Popular)</td>
+                  <td>1 Month</td>
+                  <td>Weekly Follow-ups + Progress Tracking</td>
+                  <td>₹5,000 / month</td>
+                </tr>
+                <tr>
+                  <td>Therapeutic Plan</td>
+                  <td>1 Month</td>
+                  <td>Weekly Review + Priority WhatsApp</td>
+                  <td>₹7,000 / month</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Health Conditions Treated (Interactive Category Filter) -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Health Conditions &amp; Goals We Support</h2>
+            <p class="section-subtitle">
+              Filter by category to explore the conditions and wellness programs
+              managed at Sitara's Diet Clinic.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="filter-bar">
+            <button type="button" class="filter-btn active" data-filter="all">
+              All Conditions
+            </button>
+            <button type="button" class="filter-btn" data-filter="wellness">
+              Wellness, Women &amp; Child
+            </button>
+            <button type="button" class="filter-btn" data-filter="hormonal">
+              Hormonal &amp; Metabolic
+            </button>
+            <button type="button" class="filter-btn" data-filter="clinical">
+              Clinical &amp; Medical Support
+            </button>
+          </div>
+
+          <div class="grid-3" id="conditions-grid">
+            <article class="card condition-card" data-category="wellness">
+              <span class="card-tag">Specialization</span>
+              <h3>Women &amp; Child Nutrition</h3>
+              <p>
+                Growth nutrition for children, adolescent health, maternal care,
+                and women's nutritional wellbeing across life stages.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="wellness">
+              <span class="card-tag">Wellness &amp; Fitness</span>
+              <h3>Weight Loss &amp; Weight Gain</h3>
+              <p>
+                Sustainable, home-cooked Indian meal plans for healthy fat loss
+                or lean weight gain without starvation.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="wellness">
+              <span class="card-tag">Wellness &amp; Fitness</span>
+              <h3>Bodybuilding &amp; Fitness Nutrition</h3>
+              <p>
+                Balanced protein, energy, and recovery nutrition tailored for
+                active individuals and strength training goals.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="wellness">
+              <span class="card-tag">Wellness &amp; Fitness</span>
+              <h3>Detox &amp; Gut Health</h3>
+              <p>
+                Gentle digestive reset plans focused on bloating relief,
+                microbiome balance, and clean everyday eating.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="hormonal">
+              <span class="card-tag">Hormonal &amp; Metabolic</span>
+              <h3>PCOS / PCOD &amp; Thyroid</h3>
+              <p>
+                Hormone-balancing nutrition to support cycle regularity, insulin
+                sensitivity, energy levels, and metabolic health.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="hormonal">
+              <span class="card-tag">Hormonal &amp; Metabolic</span>
+              <h3>Diabetes &amp; Cholesterol</h3>
+              <p>
+                Glycemic-conscious and heart-protective meal planning to help
+                stabilize blood sugar and lipid profiles.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="hormonal">
+              <span class="card-tag">Hormonal &amp; Metabolic</span>
+              <h3>Fatty Liver &amp; Uric Acid</h3>
+              <p>
+                Targeted liver-friendly and purine-balanced diets designed to
+                reduce inflammation and metabolic strain.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="hormonal">
+              <span class="card-tag">Digestive &amp; Recovery</span>
+              <h3>IBS, Jaundice &amp; Typhoid</h3>
+              <p>
+                Soothing, easily digestible therapeutic diets for irritable
+                bowel management and post-infection recovery.
+              </p>
+            </article>
+
+            <article class="card condition-card" data-category="clinical">
+              <span class="card-tag">Clinical Nutrition Support</span>
+              <h3>TB, Cancer, HIV/AIDS &amp; HCV</h3>
+              <p>
+                Specialized medical nutrition therapy to preserve strength,
+                immunity, and nutritional status alongside medical treatment.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Pre-Consultation Action Box -->
+      <section class="cta-banner">
+        <div class="container cta-banner-inner">
+          <div>
+            <h2>Step 1: Complete Your Pre-Consultation Form</h2>
+            <p>
+              Share your food habits and medical details online so Sitara can
+              prepare before your first session.
+            </p>
+          </div>
+          <div class="cta-group">
+            <a
+              href="https://docs.google.com/forms/d/1H1QLsOD7Hq04NOone9h7ixLFcCiwAlMSkZ4068BtisA/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-light"
+            >
+              Open Pre-Consultation Form
+            </a>
+            <a
+              href="https://wa.me/917701899413"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-light"
+            >
+              Ask on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3 class="footer-heading">Sitara's Diet Clinic</h3>
+          <p class="footer-motto">Eat well to live well</p>
+          <p>
+            Therapeutic and holistic nutrition practice by Sitara Parveen,
+            making evidence-based nutrition accessible across communities since
+            2018.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Sitara Parveen</a></li>
+            <li><a href="services.html">Plans &amp; Treated Conditions</a></li>
+            <li><a href="contact.html">Contact &amp; Clinic Hours</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact &amp; Hours</h3>
+          <ul class="footer-links">
+            <li>
+              Phone / WhatsApp: <a href="tel:+917701899413">+91 7701899413</a>
+            </li>
+            <li>
+              Email:
+              <a href="mailto:sitaraparveen1215@gmail.com"
+                >sitaraparveen1215@gmail.com</a
+              >
+            </li>
+            <li>Hours: Mon – Fri, 10:00 AM – 6:00 PM</li>
+            <li>Address: H-30, Kunwar Singh Nagar, New Delhi-110041</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Sitara's Diet Clinic. All rights reserved.</p>
+        <a
+          href="https://docs.google.com/forms/d/1H1QLsOD7Hq04NOone9h7ixLFcCiwAlMSkZ4068BtisA/viewform"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Pre-Consultation Form
+        </a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
